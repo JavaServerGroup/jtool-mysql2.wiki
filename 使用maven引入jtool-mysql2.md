@@ -1,0 +1,19 @@
+##引入只需两个步骤：
+###第一步:引入repository
+```xml
+<repositories>
+	<repository>
+		<id>jtool-mvn-repository</id>
+		<url>https://raw.github.com/JavaServerGroup/jtool-mvn-repository/master/releases</url>
+	</repository>
+</repositories>
+```
+###第二步:添加dependency
+```xml
+<dependency>
+	<groupId>com.jtool</groupId>
+	<artifactId>jtool-mysql2</artifactId>
+	<version>0.0.2</version>
+</dependency>
+```
+以上两步即可引入成功
