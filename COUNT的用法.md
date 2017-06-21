@@ -1,4 +1,4 @@
-####COUNT全部记录条数：
+#### COUNT全部记录条数：
 ```java
 int result = userDAO.select().count();
 ```
