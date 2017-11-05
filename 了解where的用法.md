@@ -1,4 +1,4 @@
-####WHERE查找制定条件：(比如查找年龄小于20的)
+#### WHERE查找制定条件：(比如查找年龄小于20的)
 ```java
 List<Users> result = userDAO.select().where("age < ?", 20).execAsList();
 List<Map<String, Object>> result = userDAO.select().where("age < ?", 20).execAsRows();
@@ -12,7 +12,7 @@ List<Map<String, Object>> result = userDAO.select().where("age < ?", 20).execAsR
 |  2 | KKL       |  18 |
 +----+-----------+-----+
 ```
-####WHERE查找多个条件：
+#### WHERE查找多个条件：
 ```java
 List<Users> result = userDAO.select().where("age < ? and name = ?", 20, "KKL").execAsList();
 List<Map<String, Object>> result = userDAO.select().where("age < ? and name = ?", 20, "KKL").execAsRows();
